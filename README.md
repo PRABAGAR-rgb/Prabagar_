@@ -38,13 +38,13 @@
 
 ### 👨‍💻 Who Am I?
 
-- 🎓 I'm **PRABAGAR C**, an aspiring Software Developer.
-- 💻 Passionate about Java Development and Web Technologies.
-- 🌱 Currently improving my programming and problem-solving skills.
-- 🚀 Interested in building real-world software applications.
-- 🔍 Exploring new technologies and development tools.
-- 🎯 Goal: Become a skilled Full Stack Developer.
-- ⚡ Fun fact: I believe consistency is the key to success!
+-  I'm **PRABAGAR C**, an aspiring Software Developer.
+-  Passionate about Java Development and Web Technologies.
+-  Currently improving my programming and problem-solving skills.
+-  Interested in building real-world software applications.
+-  Exploring new technologies and development tools.
+-  Goal: Become a skilled Full Stack Developer.
+-  Fun fact: I believe consistency is the key to success!
 
 ### 💡 My Philosophy
 
