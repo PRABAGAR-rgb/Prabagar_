@@ -184,6 +184,30 @@ jobs:
 </p>
 
 ---
+## 💼 Experience
+
+**Java Intern** · LIVEWIRE salem  
+`Feb 2025 — Aug 2025`
+
+- Built interactive web pages using React.js and Node.js with a MongoDB backend.
+- Integrated REST APIs and optimized UI performance for better responsiveness.
+- Worked with Git and GitHub in an agile team environment.
+
+`React.js` `Node.js` `MongoDB` `REST APIs` `Git` `GitHub`
+
+<br/>
+
+**Java Web Developer** · Odugaa Tech  
+`Mar 2025 — Apr 2025`
+
+- Developed a Facial Recognition and Object Detection system using Python, OpenCV, and PyTorch.
+- Implemented Convolutional Neural Networks (CNNs) for high-accuracy detection.
+- Collaborated with mentors to fine-tune models and improve real-time performance.
+
+`Python` `PyTorch` `OpenCV` `CNN`
+
+---
+
 
 ## 🌐 Connect With Me
 
