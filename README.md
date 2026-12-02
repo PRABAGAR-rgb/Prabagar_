@@ -10,9 +10,9 @@
 
 <div align="center">
 
-# Hey there, I'm PRABAGAR C 👋
+# Hey there, I'm PRABAGAR C 
 
-### 🚀 Aspiring Software Developer | Java Developer | Web Developer
+###  Aspiring Software Developer | Java Developer | Web Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Passionate+Software+Developer;Java+%26+Web+Development+Enthusiast;Building+Projects+and+Learning+Every+Day;Turning+Ideas+Into+Reality!" alt="Typing SVG" />
 
@@ -189,24 +189,33 @@ jobs:
 **Java Intern** · LIVEWIRE salem  
 `Feb 2025 — Aug 2025`
 
-- Built interactive web pages using React.js and Node.js with a MongoDB backend.
-- Integrated REST APIs and optimized UI performance for better responsiveness.
-- Worked with Git and GitHub in an agile team environment.
+Built a strong foundation in Core Java: OOP (inheritance, polymorphism, encapsulation, abstraction),
+ collections, exception handling, multithreading, and file I/O.
+Developed console-based and database-driven applications using Java and JDBC with SQL.
+Practiced writing clean, reusable code and debugging programs to solve real-world problems.
 
-`React.js` `Node.js` `MongoDB` `REST APIs` `Git` `GitHub`
+`React.js` `Node.js` `SQL` `JDBC` `Git` `GitHub`
 
 <br/>
 
 **Java Web Developer** · Odugaa Tech  
 `Mar 2025 — Apr 2025`
 
-- Developed a Facial Recognition and Object Detection system using Python, OpenCV, and PyTorch.
-- Implemented Convolutional Neural Networks (CNNs) for high-accuracy detection.
-- Collaborated with mentors to fine-tune models and improve real-time performance.
+ - Engaged in learning Java programming fundamentals and Object-Oriented Programming principles.  
+ - Developed a strong foundation in exception handling and problem-solving techniques.
 
-`Python` `PyTorch` `OpenCV` `CNN`
+`Java` `MySQL` `Git` `GitHub`
 
 ---
+## 📜 Certifications
+
+- **Foundations of Cybersecurity** — Coursera (2026)
+- **Cloud Computing** — Microsoft (2026)
+- **Machine Learning** — NoviTech (2025) · Certificate ID: `NT_B4ML319`
+- **Artificial Intelligence** — Novi Tech (2024) · Certificate ID: `NT_B12AI148`
+
+---
+
 
 
 ## 🌐 Connect With Me
@@ -217,20 +226,8 @@ jobs:
   <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://x.com/YOUR-X-USERNAME">
-  <img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
 <a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/">
   <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME">
-  <img src="https://img.shields.io/badge/TikTok-Follow-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white"/>
-</a>
-
-<a href="https://www.youtube.com/@YOUR-YOUTUBE-CHANNEL">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-EF93C4?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 <a href="mailto:YOUR-EMAIL@gmail.com">
@@ -251,7 +248,7 @@ jobs:
 
 <div align="center">
 
-### 💗 Thanks for Visiting My Profile!
+###  Thanks for Visiting My Profile!
 
 **If you like my work, consider giving my repositories a ⭐**
 
@@ -266,5 +263,5 @@ jobs:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <b>Designed with 💗 by PRABAGAR C</b>
+ 
 </p>
