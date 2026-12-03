@@ -35,7 +35,7 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 </div>
 
-[Write a concise introduction about your background, experience, and the kind of software you enjoy building.]
+I’m an Information Technology student with hands-on experience in Java, object-oriented programming, Java web applications, SQL, and MongoDB. I’ve built an AI-based Product Recommendation System using user behavior and collaborative filtering. I enjoy creating practical projects, solving problems step by step, and writing clear, maintainable code. I’m seeking entry-level opportunities in software development, Java development, or AI-based applications.
 
 **🔭 Open to:** Software Developer  · Java Developer · Web Developer
 
@@ -164,11 +164,12 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 ## 📜 Certifications
 
+## 📜 Certifications
 
-- **Foundations of Cybersecurity** — Coursera (2026)
-- **Cloud Computing** — Microsoft (2026)
-- **Foundations for Understanding AL** — IBM SkillsBuild (2026)
-- **Course on Java** — LIVEWIRE salem (2025) · Credential ID: `CO250222Z447301`
+- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3L)
+- **Cloud Computing** — Microsoft (2026) 🗺️ [Verified certificate](CERTIFICATE_URL)
+- **Foundations for Understanding AL** — IBM SkillsBuild (2026) 🗺️ [Verified certificate](CERTIFICATE_URL)
+- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](CERTIFICATE_URL)
 
 ---
 
@@ -177,8 +178,8 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-PRABAGAR--rgb-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%5BUsername%5D-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)]([LEETCODE_URL])
-[![Other Profile](https://img.shields.io/badge/Other-%5BProfile%5D-7C3AED?style=for-the-badge)]([CODING_PROFILE_URL])
+[![LeetCode](https://img.shields.io/badge/LeetCode-%5BUsername%5D-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](LEETCODE_URL)
+[![SoloLearn](https://img.shields.io/badge/SoloLearn-Profile-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)](SOLOLEARN_URL)
 
 </div>
 
@@ -221,12 +222,18 @@ open_to:
 ## 📫 Connect
 
 <div align="center">
-
-[![Email](https://img.shields.io/badge/Email-%5BEmail%5D-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[prabha2004prabha@gmail,com])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%5BLinkedIn%5D-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)]((http://www.linkedin.com/in/prabagar-c-8ab9a12a2))
-[![GitHub](https://img.shields.io/badge/GitHub-PRABAGAR--rgb-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%5BPortfolio%5D-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)]([PORTFOLIO_URL])
-
+  <a href="https://www.linkedin.com/in/prabagar-c-8ab9a12a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:prabha2004prabha@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-EF93C4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+   <a href="https://www.instagram.com/xx_.mr_smoker._xx/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </div>
 
 ---
