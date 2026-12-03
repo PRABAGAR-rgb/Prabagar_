@@ -47,30 +47,29 @@ I’m an Information Technology student with hands-on experience in Java, object
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js" />
+</p>
 
-**Frontend**
 
-![HTML5](https://skillicons.dev/icons?i=html)
-![CSS3](https://skillicons.dev/icons?i=css)
-![React](https://skillicons.dev/icons?i=react)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+**Web Development**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
+</p>
 
 **Backend & Databases**
 
-![Flask](https://skillicons.dev/icons?i=flask)
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![SQLite](https://skillicons.dev/icons?i=sqlite)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,spring,hibernate" />
+</p>
 
-**AI / ML & Tools**
 
-![PyTorch](https://skillicons.dev/icons?i=pytorch)
-![Git](https://skillicons.dev/icons?i=git)
-![Docker](https://skillicons.dev/icons?i=docker)
-![VS Code](https://skillicons.dev/icons?i=vscode)
+**Tools**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman,maven" />
+</p>
 
 </div>
 
