@@ -37,7 +37,7 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 [Write a concise introduction about your background, experience, and the kind of software you enjoy building.]
 
-**🔭 Open to:** [Software Developer ] · [Java Developer] · [Web Developer]
+**🔭 Open to:** Software Developer  · Java Developer · Web Developer
 
 ---
 
@@ -80,7 +80,7 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🔹 [Project One Name]</b></summary>
+<summary><b>🔹 [Smart Recruitment & Applicant Tracking System(ATS)]</b></summary>
 <br/>
 
 [Briefly describe the project and the problem it solves.]
@@ -140,47 +140,35 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 ## 💼 Experience
 
-### [Role or Internship Title] · [Company Name]
+**Java Intern** · LIVEWIRE salem  
+`Feb 2025 — Aug 2025`
 
-`[Month Year — Month Year]`
+  - Built a strong foundation in Core Java: OOP (inheritance, polymorphism, encapsulation, abstraction),
+ collections, exception handling, multithreading, and file I/O.
+  -  Developed console-based and database-driven applications using Java and JDBC with SQL.
+  -  Practiced writing clean, reusable code and debugging programs to solve real-world problems.
 
-- [Describe a responsibility, contribution, or achievement.]
-- [Describe tools or technologies used.]
-- [Describe a measurable result, if available.]
-
-`[Technology]` · `[Technology]` · `[Technology]`
+ `Java` `SQL` `JDBC` `Git` `GitHub`
 
 <br/>
 
-### [Role or Internship Title] · [Company Name]
+**Java Web Developer** · Odugaa Tech  
+`Mar 2025 — Apr 2025`
 
-`[Month Year — Month Year]`
+ - Engaged in learning Java programming fundamentals and Object-Oriented Programming principles.  
+ - Developed a strong foundation in exception handling and problem-solving techniques.
 
-- [Describe a responsibility, contribution, or achievement.]
-- [Describe tools or technologies used.]
-- [Describe a measurable result, if available.]
-
-`[Technology]` · `[Technology]` · `[Technology]`
-
----
-
-## 🎓 Education & Highlights
-
-| Area | Details |
-|---|---|
-| 🎓 **Education** | [Degree], [Institution], [Graduation year] |
-| 💻 **Development** | [Relevant experience, projects, or strengths] |
-| 🤖 **AI / ML** | [Relevant projects, research, or experience] |
-| 🏆 **Achievements** | [Awards, competitions, or recognition] |
-| 🧠 **Core Skills** | [Problem solving, algorithms, collaboration, or other strengths] |
+`Java` `MySQL` `Git` `GitHub`
 
 ---
 
 ## 📜 Certifications
 
-- **[Certification Name]** — [Issuing Organization] ([Year])
-- **[Certification Name]** — [Issuing Organization] ([Year])
-- **[Certification Name]** — [Issuing Organization] ([Year])
+
+- **Foundations of Cybersecurity** — Coursera (2026)
+- **Cloud Computing** — Microsoft (2026)
+- **Foundations for Understanding AL** — IBM SkillsBuild (2026)
+- **Course on Java** — LIVEWIRE salem (2025) · Credential ID: `CO250222Z447301`
 
 ---
 
@@ -219,13 +207,13 @@ learning:
   - "[Skill or subject 3]"
 
 building:
-  - "[Project or application 1]"
+  - "[Smart Recruitment & Applicant Tracking System(ATS)]"
   - "[Project or application 2]"
 
 open_to:
-  - "[Role or opportunity 1]"
-  - "[Role or opportunity 2]"
-  - "[Role or opportunity 3]"
+  - "[Software Developer]"
+  - "[Java Developer]"
+  - "[Web Developer]"
 ```
 
 ---
@@ -234,8 +222,8 @@ open_to:
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-%5BEmail%5D-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[EMAIL_ADDRESS])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%5BLinkedIn%5D-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)]([LINKEDIN_URL])
+[![Email](https://img.shields.io/badge/Email-%5BEmail%5D-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[prabha2004prabha@gmail,com])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%5BLinkedIn%5D-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)]((http://www.linkedin.com/in/prabagar-c-8ab9a12a2))
 [![GitHub](https://img.shields.io/badge/GitHub-PRABAGAR--rgb-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%5BPortfolio%5D-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)]([PORTFOLIO_URL])
 
