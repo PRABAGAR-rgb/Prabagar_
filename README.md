@@ -176,9 +176,8 @@ I’m an Information Technology student with hands-on experience in Java, object
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-PRABAGAR--rgb-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
-[![LeetCode](https://img.shields.io/badge/LeetCode-PRABAGAR-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)]([LEETCODE_URL](https://leetcode.com/u/wnQ1hCRvaB/))
-[![SoloLearn](https://img.shields.io/badge/SoloLearn-Profile-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)](SOLOLEARN_URL)
-
+[![LeetCode](https://img.shields.io/badge/LeetCode-PRABAGAR-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/wnQ1hCRvaB/)
+[![SoloLearn](https://img.shields.io/badge/SoloLearn-Profile-149EF2?style=for-the-badge&logo=sololearn&logoColor=white)](https://www.sololearn.com/en/profile/37958039)
 </div>
 
 ---
