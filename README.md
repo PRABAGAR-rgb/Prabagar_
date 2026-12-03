@@ -164,10 +164,10 @@ I’m an Information Technology student with hands-on experience in Java, object
 
 ## 📜 Certifications
 
-- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3L)
+- **Foundations of Cybersecurity** — Coursera (2026) 🗺️ [Verified certificate](https://coursera.org/verify/K3AC1GSTI1H3)
 - **Cloud Computing** — Microsoft (2026) 🗺️ [Verified certificate](CERTIFICATE_URL)
 - **Foundations for Understanding AL** — IBM SkillsBuild (2026) 🗺️ [Verified certificate](CERTIFICATE_URL)
-- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](CERTIFICATE_URL)
+- **Course on Java** — LIVEWIRE Salem (2025) · Credential ID: `CO250222Z447301` 🗺️ [Verified certificate](https://drive.google.com/file/d/1v4GwqTljLMWXKkm6OyjlxEhmyP2J3qkU/view?)
 
 ---
 
