@@ -7,16 +7,10 @@
 <br/>
 
 ![Degree](https://img.shields.io/badge/Degree-%5BB.Tech%20Information%20Technology%5D-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Location](https://img.shields.io/badge/Location-%5BCity%2C%20Country%5D-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Location](https://img.shields.io/badge/Location-%5BChennai%2C%20TamilNadu%5D-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%5BPortfolio%5D-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)]([PORTFOLIO_URL])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%5BLinkedIn%5D-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)]([LINKEDIN_URL])
-[![Email](https://img.shields.io/badge/Email-%5BEmail%5D-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[EMAIL_ADDRESS])
-[![GitHub](https://img.shields.io/badge/GitHub-%5BGitHub%5D-5B21B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PRABAGAR-rgb)
-
-<br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=PRABAGAR-rgb&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/PRABAGAR-rgb?style=for-the-badge&color=7C3AED&labelColor=1a1a2e)
@@ -34,7 +28,7 @@
 
 ```yaml
 name: "[Prabagar C]"
-role: "[Python Developer · Full Stack Developer · Software Developer]"
+role: "[ Java Developer · Full Stack Developer · Software Developer]"
 focus: "[Building practical, maintainable software and AI-driven applications]"
 mindset: "[Clean architecture, problem solving, and continuous technical growth]"
 ```
@@ -43,7 +37,7 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 [Write a concise introduction about your background, experience, and the kind of software you enjoy building.]
 
-**🔭 Open to:** [Role or opportunity 1] · [Role or opportunity 2] · [Role or opportunity 3]
+**🔭 Open to:** [Software Developer ] · [Java Developer] · [Web Developer]
 
 ---
 
@@ -53,7 +47,6 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 **Languages**
 
-![Python](https://skillicons.dev/icons?i=python)
 ![Java](https://skillicons.dev/icons?i=java)
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![TypeScript](https://skillicons.dev/icons?i=ts)
@@ -83,15 +76,6 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 ---
 
-## 🤖 AI / ML
-
-- [Machine learning frameworks and libraries]
-- [Computer vision tools and experience]
-- [Natural language processing experience]
-- [Models, techniques, or areas of focus]
-- [Deployment or MLOps tools]
-
----
 
 ## 🚀 Featured Projects
 
@@ -225,35 +209,6 @@ mindset: "[Clean architecture, problem solving, and continuous technical growth]
 
 ---
 
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PRABAGAR-rgb&theme=nord&no-frame=true&no-bg=true&margin-w=15&column=7" alt="GitHub trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PRABAGAR-rgb&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=ffffff" alt="GitHub contribution activity graph" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/PRABAGAR-rgb/PRABAGAR-rgb/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
----
 
 ## 🎯 Current Focus
 
