@@ -75,44 +75,41 @@ I’m an Information Technology student with hands-on experience in Java, object
 
 ---
 
-
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🔹 [Smart Recruitment & Applicant Tracking System(ATS)]</b></summary>
+<summary><b>🔹 Smart Recruitment and Applicant Tracking System (ATS)</b></summary>
 <br/>
 
-[Briefly describe the project and the problem it solves.]
+A recruitment platform for managing job postings, candidate profiles, and application workflows. It provides role-based access for administrators, recruiters, and candidates.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | [Languages, frameworks, and tools] |
-| **Focus** | [Main feature or technical focus] |
-| **Impact** | [Measured outcome or project result] |
-| **Repository** | [Project repository URL] |
+| **Stack** | React, Vite, Tailwind CSS, Java, Spring Boot, Spring Security, JWT, MySQL |
+| **Focus** | Recruitment workflows, role-based access control, and frontend-backend integration |
+| **Impact** | Supports job, candidate, and application management across multiple user roles |
 
-- [Key contribution or feature]
-- [Technical implementation detail]
-- [Result, improvement, or learning]
+- Developed features for managing job postings, candidate profiles, and applications.
+- Implemented role-based access for super administrators, company administrators, recruiters, and candidates.
+- Integrated the React frontend with a Spring Boot backend and MySQL data management.
 
 </details>
 
 <details>
-<summary><b>🔹 [Project Two Name]</b></summary>
+<summary><b>🔹 SWAG FASHION — E-Commerce Website</b></summary>
 <br/>
 
-[Briefly describe the project and the problem it solves.]
+A menswear e-commerce website for browsing products and collections, managing customer accounts, and viewing order history.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | [Languages, frameworks, and tools] |
-| **Focus** | [Main feature or technical focus] |
-| **Impact** | [Measured outcome or project result] |
-| **Repository** | [Project repository URL] |
+| **Stack** | React, TypeScript, Vite, Node.js, Express.js, MySQL, CSS |
+| **Focus** | Product catalog and order workflows, including checkout validation and inventory updates |
+| **Impact** | Supports product, inventory, customer, and order management |
 
-- [Key contribution or feature]
-- [Technical implementation detail]
-- [Result, improvement, or learning]
+- Built product catalog, collection, product detail, customer account, and order history features.
+- Developed an Express.js API connected to MySQL for managing products, inventory, customers, and orders.
+- Added checkout validation and inventory updates to the order workflow.
 
 </details>
 
